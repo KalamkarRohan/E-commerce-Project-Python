@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Details</title>
+</head>
+<body>
+
+    <h1>Order Details</h1>
+
+    <p><strong>Order ID:</strong> {{ order.id }}</p>
+    <p><strong>Customer:</strong> {{ order.user.username }}</p>
+
+    <p><strong>Order Information:</strong></p>
+    <ul>
+        <li>Created: {{ order.created_at }}</li>
+        <li>Status: {{ order.status }}</li>
+    </ul>
+
+    <a href="/">Back to Home</a>
+
+</body>
+</html>
